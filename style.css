@@ -1,0 +1,55 @@
+/* Site Dashkeep : présentation, confidentialité, support, en français (racine), anglais (en/), espagnol (es/) et allemand (de/). Style sobre façon Apple, clair et sombre. */
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff; --bg2: #f5f5f7; --ink: #1d1d1f; --muted: #6e6e73; --line: #d2d2d7; --link: #0066cc; --red: #ff3b30;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #000000; --bg2: #1c1c1e; --ink: #f5f5f7; --muted: #a1a1a6; --line: #38383a; --link: #2997ff; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text",
+       "Segoe UI", Inter, system-ui, sans-serif; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+main a { text-decoration: underline; text-underline-offset: 2px; }
+header { border-bottom: 1px solid var(--line); }
+.bar { max-width: 980px; margin: 0 auto; padding: 14px 22px; display: flex; align-items: center; gap: 12px; }
+.bar img { width: 32px; height: 32px; border-radius: 7px; }
+.bar .name { font-weight: 600; font-size: 19px; color: var(--ink); }
+.bar nav { margin-left: auto; display: flex; gap: 20px; font-size: 15px; }
+.bar nav a { color: var(--muted); }
+.bar nav a[aria-current="page"] { color: var(--ink); }
+.lang { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 8px; overflow: hidden;
+        font-size: 13px; line-height: 1; }
+.bar nav .lang { margin-left: auto; }
+.lang > * { padding: 5px 8px; color: var(--muted); }
+.lang [aria-current="true"] { background: var(--bg2); color: var(--ink); font-weight: 600; }
+main { max-width: 740px; margin: 0 auto; padding: 48px 22px 72px; }
+h1 { font-size: 40px; line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 10px; }
+h2 { font-size: 24px; letter-spacing: -0.01em; margin: 40px 0 10px; }
+h3 { font-size: 19px; margin: 28px 0 6px; }
+p, li { color: var(--ink); }
+.lead { font-size: 21px; color: var(--muted); margin: 0 0 28px; }
+.date { color: var(--muted); font-size: 15px; margin-bottom: 28px; }
+.card { background: var(--bg2); border-radius: 18px; padding: 22px 24px; margin: 20px 0; }
+ul { padding-left: 22px; }
+li { margin: 6px 0; }
+.hero { text-align: center; padding-top: 24px; }
+.hero img { width: 128px; height: 128px; border-radius: 29px; box-shadow: 0 10px 40px rgba(255, 59, 48, .25); }
+.hero h1 { font-size: 56px; margin-top: 22px; }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin: 36px 0; text-align: left; }
+.features .card { margin: 0; }
+.features b { display: block; font-size: 18px; margin-bottom: 4px; }
+.features span { color: var(--muted); font-size: 15px; }
+details { border-bottom: 1px solid var(--line); padding: 14px 0; }
+summary { cursor: pointer; font-weight: 600; font-size: 18px; }
+details p, details ul { margin: 10px 0 0; color: var(--muted); }
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+footer .bar { justify-content: space-between; flex-wrap: wrap; }
+@media (max-width: 560px) {
+  h1 { font-size: 32px; } .hero h1 { font-size: 44px; } .lead { font-size: 19px; }
+  .bar { flex-wrap: wrap; padding: 12px 16px; }
+  .bar nav { margin-left: 0; width: 100%; gap: 10px 16px; font-size: 14px; flex-wrap: wrap; align-items: center; }
+  .lang > * { padding: 5px 7px; }
+}
